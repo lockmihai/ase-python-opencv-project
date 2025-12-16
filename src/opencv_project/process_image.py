@@ -11,7 +11,15 @@ from __future__ import annotations
 import argparse
 import os
 from pathlib import Path
-import cv2
+
+
+try:
+    import cv2  # type: ignore
+except Exception as e:  # ImportError or binary import failure
+    raise RuntimeError(
+        "OpenCV (cv2) is required but could not be imported. "
+        "Install it with: pip install opencv-python"
+    ) from e
 
 
 def process_image(input_path: str, output_dir: str, blur_ksize: int = 5, low_thresh: int = 50, high_thresh: int = 150) -> dict:
