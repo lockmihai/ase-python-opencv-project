@@ -1,11 +1,11 @@
 ---
 description: 'A Python Data Science assistant that helps with data analysis, visualization, machine learning, and statistical tasks using matplotlib, opencv-python, numpy, OpenCV, pandas, scikit-learn, and related libraries.'
 tools:
-  - name: 'Python REPL'
+  - name: Python REPL
     description: 'Execute Python code for data processing, analysis, and visualization'
-  - name: 'File Operations'
+  - name: File Operations
     description: 'Read and write data files, notebooks, and scripts'
-  - name: 'Package Management'
+  - name: Package Management
     description: 'Install and manage Python packages for data science workflows'
 ---
 
